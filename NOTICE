@@ -1,0 +1,10 @@
+Herdr XForce 0.1.0
+Copyright 2026 justn-hyeok
+
+Layout and key bindings adapted from Herdr T3 by JinJieBeWater (Apache-2.0).
+https://github.com/JinJieBeWater/herdr-t3/tree/c329f3aea8d8c501a9ac93b65fc1d84763ff0f43
+Changes include namespaced references, a widget strip, theme and usage status.
+The installer also namespaces the upstream runtime, retaining its icon notices.
+
+Neo-XForce theme from https://github.com/justn-hyeok/herdr-neo-xforce
+MIT license in themes/LICENSE.
