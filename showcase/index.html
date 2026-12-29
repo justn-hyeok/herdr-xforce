@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Herdr XForce · Herdr / macOS</title>
+<meta name="description" content="Customize your Herdr workspace on macOS with a widget strip for agent activity, Mac health and AI usage limits.">
+<meta property="og:title" content="Herdr XForce">
+<meta property="og:description" content="Customize your Herdr workspace on macOS with a widget strip for agent activity, Mac health and AI usage limits.">
+<meta name="theme-color" content="#081225">
+<style>
+:root{--bg:#081225;--fg:#edf6ff;--accent:#69f3cf;--ink:#041829;--muted:#bed0e7;--line:#334963}
+*{box-sizing:border-box}
+html[lang=en] span[lang=ko],html[lang=ko] span[lang=en],[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main,header,footer{width:min(1180px,91%);margin:auto}
+header,footer,.row,.brand,.cmd{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,footer{padding:22px 0;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{font-weight:750;letter-spacing:-.04em;font-size:20px;gap:8px}
+.brand b{font:700 26px monospace;color:var(--accent)}
+a{color:inherit;text-underline-offset:4px}
+a:hover{text-decoration-thickness:2px}
+button,.cta{display:inline-flex;align-items:center;justify-content:center;line-height:1.25;font-family:inherit;font-size:14px;font-weight:600;cursor:pointer;color:inherit;background:transparent;border:1px solid var(--line);padding:10px 15px;border-radius:9px;min-height:42px;text-decoration:none}
+button:hover,.cta:hover{border-color:currentColor}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+button[aria-pressed=true],.cta{background:var(--accent);border-color:var(--accent);color:var(--ink)}
+.hero{display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:5%;align-items:center;padding:clamp(44px,7vw,104px) 0}
+h1,h2,p{margin:0}
+h1{font-size:clamp(52px,5.45vw,84px);letter-spacing:-.069em;line-height:1.02;margin:22px 0;text-wrap:balance}
+html[lang=ko] h1{font-size:clamp(42px,4.7vw,68px);line-height:1.16}
+small,.mono,code{font:600 13px/1.5 ui-monospace,monospace}
+small{text-transform:uppercase;color:var(--accent);letter-spacing:.04em}
+p,.help,footer{color:var(--muted)}
+.hero p{font-size:19px;max-width:47ch;margin-bottom:30px}
+.demo{padding:clamp(15px,2.2vw,30px);border:1px solid var(--line);border-radius:22px;min-width:0}
+.demo .row{gap:7px}
+.demo button{font-size:13px;padding:8px 11px}
+.help{font-size:14px;margin-top:14px}
+.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;border-block:1px solid var(--line);padding:32px 0}
+article p{margin-top:10px}
+#install{margin:60px 0;max-width:950px}
+h2{font-size:36px;letter-spacing:-.05em;margin-bottom:10px}
+.cmd{border:1px solid var(--line);padding:16px 20px;border-radius:13px;margin:16px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0;flex:1 1 75%;min-width:0}
+#feedback{color:var(--accent)}
+footer{border-top:1px solid var(--line);border-bottom:none;font-size:14px}
+.demo{background:#101f36}.strip{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:16px 0 6px}
+.strip div{flex:1;min-width:75px;background:#193351;padding:9px;border-radius:8px;font-size:12px}
+.strip b{display:block;color:var(--accent);font:600 16px monospace;margin-top:5px}
+.screen{display:grid;grid-template-columns:32% auto;background:#050e21;border-radius:9px;font:13px/2 monospace;margin-bottom:18px;color:#c8ddff}
+.screen div{padding:15px 9px;min-width:0}.screen div+div{border-left:1px solid #38587e}.screen b{color:var(--accent)}
+@media(max-width:920px){.hero{grid-template-columns:1fr;gap:36px}.notes{grid-template-columns:1fr;gap:24px}.demo{width:100%;max-width:620px;justify-self:center}h1{font-size:clamp(42px,9vw,68px)}}
+@media(max-width:510px){header .brand{font-size:17px}header .row{gap:7px;font-size:14px}header button{padding:8px}.hero p{font-size:17px}}
+</style><link rel="canonical" href="https://justn-hyeok.github.io/herdr-xforce/">
+<meta property="og:url" content="https://justn-hyeok.github.io/herdr-xforce/">
+</head>
+<body>
+<header><div class="brand"><b aria-hidden="true">⌁</b>Herdr XForce</div>
+<div class="row"><button id="language">한국어</button><a href="https://github.com/justn-hyeok/herdr-xforce">GitHub ↗</a></div></header>
+<main>
+<section class="hero">
+<div><small>Herdr / macOS</small><h1><span lang="en">Your workspace at a glance.</span><span lang="ko">작업 현황을 한 줄에.</span></h1><p><span lang="en">Choose which widgets sit above your terminals. See active agents, your Mac’s battery and plan usage as you work.</span><span lang="ko">터미널 위에 필요한 위젯을 골라 놓으세요. 작업 중인 에이전트와 배터리, 요금제 사용량을 함께 볼 수 있어요.</span></p>
+<div class="row"><a class="cta" href="#install"><span lang="en">Get started ↓</span><span lang="ko">시작하기 ↓</span></a><a href="https://github.com/justn-hyeok/herdr-xforce#readme"><span lang="en">Read the docs</span><span lang="ko">문서 보기</span> ↗</a></div></div>
+<div class="demo"><small><span lang="en">Interactive preview · Sample data</span><span lang="ko">직접 체험 · 예시 데이터</span></small><div class="strip"><div id="card0" >에이전트<b>03 / 05</b></div><div id="card1" >배터리<b>84%</b></div><div id="card2" hidden>Codex<b>32%</b></div><div id="card3" hidden>Claude<b>61%</b></div><span aria-hidden="true">⚙</span></div><div class="screen"><div>INBOX<br><b>● api</b><br>○ docs<br>○ web</div><div><b>~/workspace</b><br>$ git status<br>On branch main<br>working tree clean<br><b>❯ ▍</b></div></div><div class="row"><button aria-controls="card0" aria-pressed="true">에이전트</button><button aria-controls="card1" aria-pressed="true">배터리</button><button aria-controls="card2" aria-pressed="false">Codex</button><button aria-controls="card3" aria-pressed="false">Claude</button></div><div class="help"><span lang="en">Toggle the widgets above. XForce uses Korean labels for agents and battery.</span><span lang="ko">버튼을 눌러 위젯을 켜고 끄세요. 위젯을 모두 숨겨도 설정 아이콘은 남아요.</span></div></div>
+</section>
+<section class="notes"><article><small>01 / <span lang="en">Organize</span><span lang="ko">정리</span></small><p><span lang="en">Use the gear to show, hide or reorder widgets. Your preferences stay in your local Herdr profile.</span><span lang="ko">톱니바퀴에서 위젯을 숨기거나 순서를 바꾸세요. 설정은 로컬 Herdr 프로필에 저장됩니다.</span></p></article><article><small>02 / <span lang="en">Usage</span><span lang="ko">사용량</span></small><p><span lang="en">Four usage cards start hidden. Codex and Claude read the built-in Usage Limits reports.</span><span lang="ko">사용량 카드 4개는 처음에는 숨겨져 있어요. Codex와 Claude는 내장 Usage Limits를 사용합니다.</span></p></article><article><small>03 / <span lang="en">Palette</span><span lang="ko">색상</span></small><p><span lang="en">Choose xforce-neon for cyan highlights, or keep your existing theme override.</span><span lang="ko">xforce-neon을 선택해 청록색으로 강조하거나 기존 테마 설정을 유지하세요.</span></p></article></section>
+<section id="install"><h2><span lang="en">Get started</span><span lang="ko">시작하기</span></h2><p><span lang="en">Open Herdr once on macOS with the Usage Limits mod. Install with Git and Python 3.9+, then select Settings → Layout → XForce.</span><span lang="ko">macOS에서 Usage Limits가 포함된 Herdr를 한 번 여세요. Git과 Python 3.9 이상으로 설치한 뒤 설정 → 레이아웃 → XForce를 선택하세요.</span></p><div class="cmd"><pre><code>git clone https://github.com/justn-hyeok/herdr-xforce.git
+cd herdr-xforce &amp;&amp; python3 install.py</code></pre><button id="copy"><span lang="en">Copy</span><span lang="ko">복사</span></button></div><div id="feedback" role="status"></div>
+<a href="https://github.com/justn-hyeok/herdr-xforce#install"><span lang="en">Full installation guide</span><span lang="ko">전체 설치 안내</span> ↗</a></section>
+</main><footer><span>Herdr XForce / Apache-2.0</span><a href="https://github.com/justn-hyeok/herdr-xforce/issues">GitHub Issues ↗</a></footer>
+<script>
+const el=id=>document.getElementById(id);
+const ko=()=>document.documentElement.lang==='ko';
+function language(k){
+ document.documentElement.lang=k?'ko':'en';
+ el('language').textContent=k?'English':'한국어';
+ if(el('feedback'))el('feedback').textContent='';
+}
+language(navigator.language.startsWith('ko'));
+el('language').onclick=()=>language(!ko());
+if(el('copy'))el('copy').onclick=async()=>{
+ const code=document.querySelector('code');
+ try{await navigator.clipboard.writeText(code.textContent);el('feedback').textContent=ko()?'복사했습니다.':'Copied.'}
+ catch{getSelection().selectAllChildren(code);el('feedback').textContent=ko()?'선택한 명령을 직접 복사하세요.':'Copy the selected command manually.'}
+};
+document.querySelectorAll('[aria-controls]').forEach(button=>button.onclick=()=>{
+ const card=el(button.getAttribute('aria-controls'));
+ card.hidden=!card.hidden;
+ button.setAttribute('aria-pressed',String(!card.hidden));
+});
+</script></body></html>

@@ -1,4 +1,8 @@
+[![Herdr XForce — System and agent status in Herdr.](showcase/banner.svg)](https://justn-hyeok.github.io/herdr-xforce/)
+
 # Herdr XForce
+
+**Keep agent activity and Mac health above your terminal.** · [Interactive tour](https://justn-hyeok.github.io/herdr-xforce/)
 
 **Under active development.** A macOS layout for [Herdr](https://herdr.dev) with a configurable widget strip, agent inbox, terminal tabs, file panel and the Neo-XForce palette. Widget labels are in Korean.
 
